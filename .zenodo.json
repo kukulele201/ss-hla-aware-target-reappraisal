@@ -1,0 +1,15 @@
+{
+  "title": "HLA-aware genetic reappraisal of drug targets in Sjögren's syndrome — Analysis Code",
+  "description": "Analysis code and per-value provenance tables underlying the manuscript 'Human leukocyte antigen-aware genetic reappraisal of drug targets in Sjögren's syndrome: no confirmed causal target and a reproducible lymphoid-organization program' (Clinical and Experimental Rheumatology, Brief Paper). Includes the tiered HLA-aware pipeline: cis-pQTL/cis-eQTL Mendelian randomization and colocalization (coloc.abf), MHC-aware SuSiE fine-mapping and signal-pair colocalization, SMR/HEIDI, composition-adjusted bulk WGCNA, cross-dataset single-cell/spatial consistency testing, and CD40 variant-level fine-mapping with cross-platform pQTL replication. Input datasets are publicly available (FinnGen R12 M13_SJOGREN; UK Biobank Pharma Proteomics Project; SCALLOP-INF; deCODE; eQTLGen; GTEx v8; GEO GSE173808 and GSE40611; single-cell/spatial: Zenodo 10884425, CELLxGENE GZMK collection, Zenodo 20588865) and are not redistributed here.",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "MIT",
+  "creators": [
+    {"name": "Wang, Chengze", "orcid": "0000-0003-2349-6427", "affiliation": "Stomatology Hospital, School of Stomatology, Zhejiang University School of Medicine, Hangzhou, China"},
+    {"name": "An, Wenyue", "affiliation": "Stomatology Hospital, School of Stomatology, Zhejiang University School of Medicine, Hangzhou, China"},
+    {"name": "Lin, Mengna", "affiliation": "Stomatology Hospital, School of Stomatology, Zhejiang University School of Medicine, Hangzhou, China"},
+    {"name": "Wang, Ying", "affiliation": "Stomatology Hospital, School of Stomatology, Zhejiang University School of Medicine, Hangzhou, China"},
+    {"name": "Yang, Guoli", "affiliation": "Stomatology Hospital, School of Stomatology, Zhejiang University School of Medicine, Hangzhou, China"}
+  ],
+  "keywords": ["Sjogren's syndrome", "Mendelian randomization", "colocalization", "HLA", "SuSiE fine-mapping", "cis-pQTL", "CD40", "tertiary lymphoid structures", "CXCL13", "single-cell RNA sequencing"]
+}
